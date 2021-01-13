@@ -1,0 +1,1 @@
+Dailies: https://docs.google.com/document/d/1LQM1j9oKax8zHPQzYmx_Enm8EbS2xs8bihXPateI4YA/edit?usp=sharing
